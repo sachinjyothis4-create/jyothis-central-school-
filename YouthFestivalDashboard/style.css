@@ -1,0 +1,277 @@
+/* ===============================
+   GLOBAL
+================================ */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:'Poppins',sans-serif;
+    background:linear-gradient(135deg,#081229,#142850);
+    color:#fff;
+    overflow-x:hidden;
+}
+
+img{
+    max-width:100%;
+    display:block;
+}
+
+/* ===============================
+   HEADER
+================================ */
+
+header{
+    background:linear-gradient(90deg,#FFD700,#FFC107);
+    color:#111;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:15px 40px;
+    box-shadow:0 5px 20px rgba(0,0,0,.35);
+}
+
+.logo-area{
+    display:flex;
+    align-items:center;
+    gap:20px;
+}
+
+#logo{
+    width:85px;
+    height:85px;
+    object-fit:contain;
+}
+
+.logo-area h1{
+    font-size:34px;
+    font-weight:700;
+}
+
+.logo-area h2{
+    font-size:18px;
+    color:#333;
+    margin-top:5px;
+}
+
+.clock{
+    font-size:34px;
+    font-weight:bold;
+}
+
+/* ===============================
+   HERO
+================================ */
+
+.hero{
+    width:100%;
+    height:18vw;
+    min-height:220px;
+    max-height:350px;
+    overflow:hidden;
+}
+
+.banner{
+    width:100%;
+    height:100%;
+    object-fit:cover;
+    object-position:center;
+}
+
+/* ===============================
+   HOUSE SCORES
+================================ */
+
+.houses{
+    display:grid;
+    grid-template-columns:repeat(4,1fr);
+    gap:20px;
+    padding:20px;
+}
+
+.house{
+    border-radius:18px;
+    padding:25px;
+    text-align:center;
+    box-shadow:0 10px 25px rgba(0,0,0,.35);
+    transition:.3s;
+}
+
+.house:hover{
+    transform:translateY(-5px);
+}
+
+.house h3{
+    font-size:24px;
+    margin-bottom:15px;
+}
+
+.house div{
+    font-size:60px;
+    font-weight:bold;
+}
+
+.blue{
+    background:#1565C0;
+}
+
+.green{
+    background:#2E7D32;
+}
+
+.red{
+    background:#C62828;
+}
+
+.yellow{
+    background:#F9A825;
+    color:#111;
+}
+
+/* ===============================
+   CURRENT / NEXT PROGRAM
+================================ */
+
+/* ===============================
+   RESULTS
+================================ */
+
+.results{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:20px;
+    padding:0 20px 25px;
+}
+
+.result-card{
+    background:rgba(255,255,255,.08);
+    backdrop-filter:blur(10px);
+    border-radius:18px;
+    padding:25px;
+    box-shadow:0 8px 20px rgba(0,0,0,.3);
+}
+
+.result-card h2{
+    color:#FFD700;
+    font-size:28px;
+    margin-bottom:8px;
+}
+
+.result-card h3{
+    color:#7CFC00;
+    font-size:24px;
+    margin-bottom:20px;
+}
+
+.result-card p{
+    font-size:22px;
+    margin:10px 0;
+    line-height:1.4;
+}
+
+.result-card span{
+    font-weight:600;
+}
+
+/* ===============================
+   FOOTER
+================================ */
+
+footer{
+    background:#FFD700;
+    color:#111;
+    text-align:center;
+    font-size:22px;
+    font-weight:bold;
+    padding:15px;
+}
+
+/* ===============================
+   SCORE UPDATE ANIMATION
+================================ */
+
+.score-update{
+    animation:pop .4s ease;
+}
+
+@keyframes pop{
+
+    0%{
+        transform:scale(1);
+    }
+
+    50%{
+        transform:scale(1.18);
+    }
+
+    100%{
+        transform:scale(1);
+    }
+
+}
+
+/* ===============================
+   RESPONSIVE
+================================ */
+
+@media(max-width:1200px){
+
+.houses{
+grid-template-columns:repeat(2,1fr);
+}
+
+.results{
+grid-template-columns:repeat(2,1fr);
+}
+
+
+}
+
+@media(max-width:768px){
+
+header{
+flex-direction:column;
+text-align:center;
+gap:15px;
+}
+
+.hero{
+height:180px;
+}
+
+.houses{
+grid-template-columns:1fr;
+}
+
+.results{
+grid-template-columns:1fr;
+}
+
+.logo-area h1{
+font-size:24px;
+}
+
+.logo-area h2{
+font-size:16px;
+}
+
+.house div{
+font-size:48px;
+}
+
+.program-card p{
+font-size:24px;
+}
+
+.result-card p{
+font-size:20px;
+}
+
+.clock{
+font-size:24px;
+}
+
+}
